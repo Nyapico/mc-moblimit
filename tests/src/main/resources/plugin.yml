@@ -1,0 +1,8 @@
+name: DomMobLimitTest
+version: 1.0.0
+main: net.domcraft.moblimit.test.MobLimitTest
+api-version: '1.21'
+depend: [DomMobLimit]
+commands:
+  moblimittest:
+    description: Isolated disposable rig tests only

@@ -1,0 +1,14 @@
+name: DomMobLimit
+version: 1.0.0
+main: net.domcraft.moblimit.DomMobLimit
+api-version: '1.21.8'
+description: Mainのチャンク単位モブ上限と保護対象を管理
+commands:
+  dommoblimit:
+    aliases: [dmlimit]
+    description: 上限・過密状態・停止・復元の管理
+    permission: dommoblimit.admin
+    usage: /<command> status|scan|pause|resume|reload|restore <archive-id>
+permissions:
+  dommoblimit.admin:
+    default: op

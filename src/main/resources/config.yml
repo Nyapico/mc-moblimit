@@ -1,0 +1,19 @@
+# Main以外は変更しない。名前付き・飼い慣らし済み・村人/行商人は常に保護。
+enabled: true
+worlds: [Main]
+limit: 100
+# dry-runでは生成拒否/削除をせず、超過数だけ管理者コマンドで確認できる。
+dry-run: false
+check-interval-ticks: 100
+max-chunks-per-tick: 8
+max-removals-per-tick: 10
+# 1回のAPI呼び出しは途中停止できないので時間上限はsoft limit。
+work-budget-millis: 2.0
+protected-warning:
+  threshold: 100
+  sustained-seconds: 60
+  cooldown-seconds: 600
+player-notice-cooldown-seconds: 30
+# 復旧データは自動削除しない。保存失敗時は削除を停止。
+archive:
+  max-pending: 20
